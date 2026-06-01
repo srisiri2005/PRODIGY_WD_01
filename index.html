@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nexus Labs - Interactive navigation menu with smooth scroll, glassmorphic styles, and fluid hover animations.">
+    <title>Nexus Labs | Next-Gen Digital Experience</title>
+    
+    <!-- Google Fonts: Outfit for Headings, Inter for Body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar-header" id="navbar">
+        <div class="nav-container">
+            <!-- Brand Logo -->
+            <a href="#home" class="nav-logo">
+                <span class="logo-dot"></span>
+                <span class="logo-text">NEXUS</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links">
+                    <!-- The moving/sliding background pill for hover effects -->
+                    <div class="nav-hover-bg" id="navHoverBg"></div>
+                    
+                    <li><a href="#home" class="nav-item active" data-section="home">Home</a></li>
+                    <li><a href="#features" class="nav-item" data-section="features">Features</a></li>
+                    <li><a href="#services" class="nav-item" data-section="services">Services</a></li>
+                    <li><a href="#portfolio" class="nav-item" data-section="portfolio">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-item" data-section="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA / Action Button in Navbar -->
+            <div class="nav-actions">
+                <a href="#contact" class="nav-btn">Get Started</a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button (Hamburger) -->
+            <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="bar bar-1"></span>
+                <span class="bar bar-2"></span>
+                <span class="bar bar-3"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Overlay Menu -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <ul class="mobile-drawer-links">
+            <li><a href="#home" class="mobile-drawer-item active" data-section="home">Home</a></li>
+            <li><a href="#features" class="mobile-drawer-item" data-section="features">Features</a></li>
+            <li><a href="#services" class="mobile-drawer-item" data-section="services">Services</a></li>
+            <li><a href="#portfolio" class="mobile-drawer-item" data-section="portfolio">Portfolio</a></li>
+            <li><a href="#contact" class="mobile-drawer-item" data-section="contact">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+            <a href="#contact" class="nav-btn drawer-btn">Get Started</a>
+        </div>
+    </div>
+
+    <!-- MAIN SECTIONS -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section section">
+            <canvas id="heroCanvas" class="hero-canvas"></canvas>
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-glowing-sphere"></div>
+            <div class="container hero-content">
+                <div class="badge">Innovation Hub</div>
+                <h1 class="hero-title">Crafting the Future of <span class="gradient-text">Digital Interfaces</span></h1>
+                <p class="hero-subtitle">We design and build bespoke digital ecosystems that integrate premium interactivity, breathtaking design, and raw speed. Explore the interface.</p>
+                <div class="hero-buttons">
+                    <a href="#features" class="btn btn-primary">Explore Platform</a>
+                    <a href="#portfolio" class="btn btn-secondary">Our Showcase</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse-icon">
+                    <div class="wheel"></div>
+                </div>
+                <span>Scroll Down</span>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Platform Features</span>
+                    <h2 class="section-title">Designed for Interactivity</h2>
+                    <p class="section-desc">Experience visual fidelity paired with lightning-fast execution. Every pixel has a purpose.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <!-- Feature Card 1 -->
+                    <div class="card feature-card">
+                        <div class="card-glow"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles"><path d="M12 3v1a1 1 0 0 0 1 1h1M12 21v-1a1 1 0 0 0-1-1h-1M3 12h1a1 1 0 0 0 1-1V10M21 12h-1a1 1 0 0 0-1 1v1M5 5l.7.7M18.3 18.3l.7.7M18.3 5.7l-.7.7M5.7 18.3l-.7.7"/><path d="M9 8.5 12 3l3 5.5L20.5 12 15 15l-3 6-3-6L3.5 12z"/></svg>
+                        </div>
+                        <h3>Glassmorphism UI</h3>
+                        <p>Sophisticated translucent layers leveraging hardware-accelerated CSS filters for beautiful depth.</p>
+                    </div>
+
+                    <!-- Feature Card 2 -->
+                    <div class="card feature-card">
+                        <div class="card-glow"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-activity"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                        </div>
+                        <h3>Fluid Transitions</h3>
+                        <p>Micro-interactions that react to hover states and user scroll, giving the page an active, organic feel.</p>
+                    </div>
+
+                    <!-- Feature Card 3 -->
+                    <div class="card feature-card">
+                        <div class="card-glow"></div>
+                        <div class="card-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-fingerprint"><path d="M2 12a10 10 0 0 1 13-9.54"/><path d="M22 12a10 10 0 0 0-13-9.54"/><path d="M8 12a4 4 0 0 1 8 0v4"/><path d="M5 12a7 7 0 0 1 14 0v4"/><path d="M12 19a1 1 0 0 0 1-1V8.5a1.5 1.5 0 0 0-3 0v4"/><path d="M15 12a2.5 2.5 0 0 0-5 0v3"/></svg>
+                        </div>
+                        <h3>Scroll Observer</h3>
+                        <p>Real-time viewport tracking highlights current sections dynamically in the header navigation menu.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Our Capabilities</span>
+                    <h2 class="section-title">Technological Expertise</h2>
+                    <p class="section-desc">We combine creative artistry with clean code execution. Here is how we deliver value.</p>
+                </div>
+
+                <div class="services-list">
+                    <div class="service-item card">
+                        <div class="service-meta">
+                            <span class="service-num">01</span>
+                            <h3>Frontend Engineering</h3>
+                        </div>
+                        <p>Custom HTML5, CSS3, and JavaScript, leveraging CSS Variables, animations, and high performance APIs for buttery-smooth rendering.</p>
+                    </div>
+                    <div class="service-item card">
+                        <div class="service-meta">
+                            <span class="service-num">02</span>
+                            <h3>Creative Interaction Design</h3>
+                        </div>
+                        <p>Interactive prototypes, motion curves, floating scroll effects, and custom visual filters designed to increase user retention and delight.</p>
+                    </div>
+                    <div class="service-item card">
+                        <div class="service-meta">
+                            <span class="service-num">03</span>
+                            <h3>Responsive Architecture</h3>
+                        </div>
+                        <p>Mobile-first stylesheets, clean breakpoints, flex and grid systems, and smart toggles optimizing the user journey across all screen form-factors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="subtitle">Latest Works</span>
+                    <h2 class="section-title">Creative Showcase</h2>
+                    <p class="section-desc">A selection of premium digital products crafted to push technological boundaries.</p>
+                </div>
+
+                <div class="portfolio-grid">
+                    <!-- Project 1 -->
+                    <div class="portfolio-item card">
+                        <div class="portfolio-img-container">
+                            <div class="portfolio-gradient p1"></div>
+                            <div class="portfolio-hover-overlay">
+                                <h4>Aether Interface</h4>
+                                <span>UX/UI Framework</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="portfolio-item card">
+                        <div class="portfolio-img-container">
+                            <div class="portfolio-gradient p2"></div>
+                            <div class="portfolio-hover-overlay">
+                                <h4>Nova Dashboard</h4>
+                                <span>Web Application</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="portfolio-item card">
+                        <div class="portfolio-img-container">
+                            <div class="portfolio-gradient p3"></div>
+                            <div class="portfolio-hover-overlay">
+                                <h4>Helix Core</h4>
+                                <span>3D WebGL Configurator</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section">
+            <div class="contact-glowing-sphere"></div>
+            <div class="container">
+                <div class="contact-wrapper card">
+                    <div class="contact-info">
+                        <span class="subtitle">Get In Touch</span>
+                        <h2>Let's build something extraordinary</h2>
+                        <p>Have an idea or a project in mind? Drop us a message, and our design engineering team will get back to you within 24 hours.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail">
+                                <span class="detail-icon">✉</span>
+                                <span class="detail-text">hello@nexuslabs.io</span>
+                            </div>
+                            <div class="contact-detail">
+                                <span class="detail-icon">☏</span>
+                                <span class="detail-text">+1 (555) 019-2831</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" id="contactForm" onsubmit="event.preventDefault(); alert('Message sent successfully! (Demo Form)');">
+                        <div class="form-group">
+                            <input type="text" id="name" required placeholder=" ">
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" required placeholder=" ">
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" required placeholder=" "></textarea>
+                            <label for="message">Project Description</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary submit-btn">
+                            <span>Send Message</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send-horizontal"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="nav-logo">
+                    <span class="logo-dot"></span>
+                    <span class="logo-text">NEXUS</span>
+                </a>
+                <p>Creating visual paradigms and interactive solutions for the modern web.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#services">Services</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Nexus Labs. All rights reserved. Crafted with precision.</p>
+        </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-up"><path d="m18 15-6-6-6 6"/><path d="M12 9V21"/></svg>
+    </button>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
